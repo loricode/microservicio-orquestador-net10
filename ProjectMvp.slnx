@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Backend/" />
+  <Folder Name="/Backend/OrchestractorService/">
+    <Project Path="Backend/OrchestractorService/WebApiOrchestrator/WebApiOrchestrator.csproj" />
+  </Folder>
+  <Folder Name="/Backend/UserService/">
+    <Project Path="Backend/UserService/Application/Application.csproj" />
+    <Project Path="Backend/UserService/Domain/Domain.csproj" />
+    <Project Path="Backend/UserService/Persistence/Persistence.csproj" />
+    <Project Path="Backend/UserService/WebApiUser/WebApiUser.csproj" />
+  </Folder>
+</Solution>

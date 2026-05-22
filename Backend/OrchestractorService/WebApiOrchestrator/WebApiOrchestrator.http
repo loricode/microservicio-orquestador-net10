@@ -1,0 +1,6 @@
+@WebApiOrchestrator_HostAddress = http://localhost:5184
+
+GET {{WebApiOrchestrator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
