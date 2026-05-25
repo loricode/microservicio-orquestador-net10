@@ -9,10 +9,10 @@ namespace WebApiUser.Controllers
     {
         private readonly EmployeeService _service = service;
 
-        [HttpGet]
-        public async Task<IActionResult> Get()
+        [HttpGet("{employeeId}")]
+        public async Task<IActionResult> Get(Guid employeeId)
         {
-            return Ok(await _service.GetAll());
+            return Ok(await _service.GetEmployeeAsync(employeeId));
         }
     }
 }

@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A68D3785-ECDB-785E-C559-215ECF6C6128}|Backend\\UserService\\Persistence\\Persistence.csproj|c:\\users\\ajcam\\source\\repos\\projectmvp\\backend\\userservice\\persistence\\repository\\employee\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A68D3785-ECDB-785E-C559-215ECF6C6128}|Backend\\UserService\\Persistence\\Persistence.csproj|solutionrelative:backend\\userservice\\persistence\\repository\\employee\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9BA7AC26-4A9F-D874-D74B-40270D7E7E08}|Backend\\OrchestractorService\\WebApiOrchestrator\\WebApiOrchestrator.csproj|c:\\users\\ajcam\\source\\repos\\projectmvp\\backend\\orchestractorservice\\webapiorchestrator\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BA7AC26-4A9F-D874-D74B-40270D7E7E08}|Backend\\OrchestractorService\\WebApiOrchestrator\\WebApiOrchestrator.csproj|solutionrelative:backend\\orchestractorservice\\webapiorchestrator\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D9EB1641-4AE3-F27C-6AB2-1FDB2D8BFC42}|Backend\\UserService\\Application\\Application.csproj|c:\\users\\ajcam\\source\\repos\\projectmvp\\backend\\userservice\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{D9EB1641-4AE3-F27C-6AB2-1FDB2D8BFC42}|Backend\\UserService\\Application\\Application.csproj|solutionrelative:backend\\userservice\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{9BA7AC26-4A9F-D874-D74B-40270D7E7E08}|Backend\\OrchestractorService\\WebApiOrchestrator\\WebApiOrchestrator.csproj|c:\\users\\ajcam\\source\\repos\\projectmvp\\backend\\orchestractorservice\\webapiorchestrator\\services\\equipmentserviceexternal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BA7AC26-4A9F-D874-D74B-40270D7E7E08}|Backend\\OrchestractorService\\WebApiOrchestrator\\WebApiOrchestrator.csproj|solutionrelative:backend\\orchestractorservice\\webapiorchestrator\\services\\equipmentserviceexternal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BA7AC26-4A9F-D874-D74B-40270D7E7E08}|Backend\\OrchestractorService\\WebApiOrchestrator\\WebApiOrchestrator.csproj|c:\\users\\ajcam\\source\\repos\\projectmvp\\backend\\orchestractorservice\\webapiorchestrator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BA7AC26-4A9F-D874-D74B-40270D7E7E08}|Backend\\OrchestractorService\\WebApiOrchestrator\\WebApiOrchestrator.csproj|solutionrelative:backend\\orchestractorservice\\webapiorchestrator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BA7AC26-4A9F-D874-D74B-40270D7E7E08}|Backend\\OrchestractorService\\WebApiOrchestrator\\WebApiOrchestrator.csproj|c:\\users\\ajcam\\source\\repos\\projectmvp\\backend\\orchestractorservice\\webapiorchestrator\\services\\employeeserviceexternal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BA7AC26-4A9F-D874-D74B-40270D7E7E08}|Backend\\OrchestractorService\\WebApiOrchestrator\\WebApiOrchestrator.csproj|solutionrelative:backend\\orchestractorservice\\webapiorchestrator\\services\\employeeserviceexternal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BE695FA-FA22-4656-9737-F9C35EB6F427}|Backend\\EquipmentService\\WebApiEquipment\\WebApiEquipment.csproj|c:\\users\\ajcam\\source\\repos\\projectmvp\\backend\\equipmentservice\\webapiequipment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9BE695FA-FA22-4656-9737-F9C35EB6F427}|Backend\\EquipmentService\\WebApiEquipment\\WebApiEquipment.csproj|solutionrelative:backend\\equipmentservice\\webapiequipment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BE695FA-FA22-4656-9737-F9C35EB6F427}|Backend\\EquipmentService\\WebApiEquipment\\WebApiEquipment.csproj|c:\\users\\ajcam\\source\\repos\\projectmvp\\backend\\equipmentservice\\webapiequipment\\controllers\\equipmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BE695FA-FA22-4656-9737-F9C35EB6F427}|Backend\\EquipmentService\\WebApiEquipment\\WebApiEquipment.csproj|solutionrelative:backend\\equipmentservice\\webapiequipment\\controllers\\equipmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,36 +34,89 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "EmployeeRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\UserService\\Persistence\\Repository\\Employee\\EmployeeRepository.cs",
-              "RelativeDocumentMoniker": "Backend\\UserService\\Persistence\\Repository\\Employee\\EmployeeRepository.cs",
-              "ToolTip": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\UserService\\Persistence\\Repository\\Employee\\EmployeeRepository.cs",
-              "RelativeToolTip": "Backend\\UserService\\Persistence\\Repository\\Employee\\EmployeeRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\OrchestractorService\\WebApiOrchestrator\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Backend\\OrchestractorService\\WebApiOrchestrator\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\OrchestractorService\\WebApiOrchestrator\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Backend\\OrchestractorService\\WebApiOrchestrator\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAcAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-22T23:12:35.521Z",
+              "WhenOpened": "2026-05-25T04:36:04.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\OrchestractorService\\WebApiOrchestrator\\Program.cs",
+              "RelativeDocumentMoniker": "Backend\\OrchestractorService\\WebApiOrchestrator\\Program.cs",
+              "ToolTip": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\OrchestractorService\\WebApiOrchestrator\\Program.cs",
+              "RelativeToolTip": "Backend\\OrchestractorService\\WebApiOrchestrator\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:33:30.726Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Application.csproj",
-              "DocumentMoniker": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\UserService\\Application\\Application.csproj",
-              "RelativeDocumentMoniker": "Backend\\UserService\\Application\\Application.csproj",
-              "ToolTip": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\UserService\\Application\\Application.csproj",
-              "RelativeToolTip": "Backend\\UserService\\Application\\Application.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-22T23:10:09.143Z"
+              "Title": "EquipmentServiceExternal.cs",
+              "DocumentMoniker": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\OrchestractorService\\WebApiOrchestrator\\Services\\EquipmentServiceExternal.cs",
+              "RelativeDocumentMoniker": "Backend\\OrchestractorService\\WebApiOrchestrator\\Services\\EquipmentServiceExternal.cs",
+              "ToolTip": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\OrchestractorService\\WebApiOrchestrator\\Services\\EquipmentServiceExternal.cs",
+              "RelativeToolTip": "Backend\\OrchestractorService\\WebApiOrchestrator\\Services\\EquipmentServiceExternal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:33:20.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeServiceExternal.cs",
+              "DocumentMoniker": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\OrchestractorService\\WebApiOrchestrator\\Services\\EmployeeServiceExternal.cs",
+              "RelativeDocumentMoniker": "Backend\\OrchestractorService\\WebApiOrchestrator\\Services\\EmployeeServiceExternal.cs",
+              "ToolTip": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\OrchestractorService\\WebApiOrchestrator\\Services\\EmployeeServiceExternal.cs",
+              "RelativeToolTip": "Backend\\OrchestractorService\\WebApiOrchestrator\\Services\\EmployeeServiceExternal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:33:19.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\EquipmentService\\WebApiEquipment\\appsettings.json",
+              "RelativeDocumentMoniker": "Backend\\EquipmentService\\WebApiEquipment\\appsettings.json",
+              "ToolTip": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\EquipmentService\\WebApiEquipment\\appsettings.json",
+              "RelativeToolTip": "Backend\\EquipmentService\\WebApiEquipment\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T04:28:23.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EquipmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\EquipmentService\\WebApiEquipment\\Controllers\\EquipmentsController.cs",
+              "RelativeDocumentMoniker": "Backend\\EquipmentService\\WebApiEquipment\\Controllers\\EquipmentsController.cs",
+              "ToolTip": "C:\\Users\\ajcam\\source\\repos\\ProjectMvp\\Backend\\EquipmentService\\WebApiEquipment\\Controllers\\EquipmentsController.cs",
+              "RelativeToolTip": "Backend\\EquipmentService\\WebApiEquipment\\Controllers\\EquipmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T01:31:43.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             }
           ]
         }

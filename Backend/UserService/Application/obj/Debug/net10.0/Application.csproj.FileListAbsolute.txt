@@ -28,3 +28,4 @@ C:\Users\ajcam\source\repos\ProjectMvp\Backend\UserService\Application\obj\Debug
 C:\Users\ajcam\source\repos\ProjectMvp\Backend\UserService\Application\obj\Debug\net10.0\refint\Application.dll
 C:\Users\ajcam\source\repos\ProjectMvp\Backend\UserService\Application\obj\Debug\net10.0\Application.pdb
 C:\Users\ajcam\source\repos\ProjectMvp\Backend\UserService\Application\obj\Debug\net10.0\ref\Application.dll
+C:\Users\ajcam\source\repos\ProjectMvp\Backend\UserService\Application\obj\Debug\net10.0\Application.sourcelink.json

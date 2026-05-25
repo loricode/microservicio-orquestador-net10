@@ -1,22 +1,18 @@
 ﻿using WebApiOrchestrator.Interfaces;
 using WebApiOrchestrator.DTOs;
-using System.Net.Http.Json;
 
 namespace WebApiOrchestrator.Services
 {
-    public class EmployeeServiceExternal : IEmployeeServiceExternal
+    public class EmployeeServiceExternal(HttpClient httpClient) : IEmployeeServiceExternal
     {
 
-        private readonly HttpClient _httpClient;
-        public EmployeeServiceExternal(HttpClient httpClient)
+        private readonly HttpClient _httpClient = httpClient;
+
+        public async Task<EmployeeDto> GetEmployeeAsync(Guid employeeId)
         {
-            _httpClient = httpClient;
-        }
-        public async Task<List<EmployeeDto>> GetEmployeesAsync()
-        {
-            return await _httpClient.GetFromJsonAsync<List<EmployeeDto>>(
-                "/api/employees"
-            ) ?? [];
+            return await _httpClient.GetFromJsonAsync<EmployeeDto>(
+                $"/api/employees/{employeeId}"
+            ) ?? new EmployeeDto();
         }
 
     }

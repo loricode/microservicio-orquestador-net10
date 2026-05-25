@@ -1,4 +1,5 @@
 ﻿using Application.Interfaces.EmployeeRepository;
+using Domain.DTOs;
 using Domain.Entities;
 
 namespace Application.Services
@@ -12,9 +13,9 @@ namespace Application.Services
             _repo = repo;
         }
 
-        public Task<List<EmployeeEntity>> GetAll()
+        public Task<EmployeeDto> GetEmployeeAsync(Guid employeeId)
         {
-            return _repo.GetAllAsync();
+            return _repo.GetEmployeeAsync(employeeId);
         }
     }
 }

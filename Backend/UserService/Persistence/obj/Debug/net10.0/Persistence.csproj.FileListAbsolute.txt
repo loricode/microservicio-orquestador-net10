@@ -36,3 +36,4 @@ C:\Users\ajcam\source\repos\ProjectMvp\Backend\UserService\Persistence\obj\Debug
 C:\Users\ajcam\source\repos\ProjectMvp\Backend\UserService\Persistence\obj\Debug\net10.0\Persistence.pdb
 C:\Users\ajcam\source\repos\ProjectMvp\Backend\UserService\Persistence\obj\Debug\net10.0\Persistence.genruntimeconfig.cache
 C:\Users\ajcam\source\repos\ProjectMvp\Backend\UserService\Persistence\obj\Debug\net10.0\ref\Persistence.dll
+C:\Users\ajcam\source\repos\ProjectMvp\Backend\UserService\Persistence\obj\Debug\net10.0\Persistence.sourcelink.json

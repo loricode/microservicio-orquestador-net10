@@ -1,5 +1,11 @@
 <Solution>
   <Folder Name="/Backend/" />
+  <Folder Name="/Backend/EquipmentService/">
+    <Project Path="Backend/EquipmentService/Application/Application.csproj" Id="e40ff1a3-4f33-4040-b237-a9f40df8d5b8" />
+    <Project Path="Backend/EquipmentService/Domain/Domain.csproj" Id="b6c08f61-c298-4b2e-aad5-deac9a8f62a2" />
+    <Project Path="Backend/EquipmentService/Persistence/Persistence.csproj" Id="77767672-832d-4bb8-ace7-50f72e9979da" />
+    <Project Path="Backend/EquipmentService/WebApiEquipment/WebApiEquipment.csproj" Id="9be695fa-fa22-4656-9737-f9c35eb6f427" />
+  </Folder>
   <Folder Name="/Backend/OrchestractorService/">
     <Project Path="Backend/OrchestractorService/WebApiOrchestrator/WebApiOrchestrator.csproj" />
   </Folder>

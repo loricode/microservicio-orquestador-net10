@@ -1,6 +1,7 @@
 using Application.Interfaces.EmployeeRepository;
-using Microsoft.EntityFrameworkCore;
+using Domain.DTOs;
 using Domain.Entities;
+using Microsoft.EntityFrameworkCore;
 
 namespace Persistence.Repository.Employee
 {
@@ -9,9 +10,19 @@ namespace Persistence.Repository.Employee
 
        private readonly AppDbContext _context = context;
 
-        public async Task<List<EmployeeEntity>> GetAllAsync()
+        public async Task<EmployeeDto> GetEmployeeAsync(Guid employeeId)
         {
-          return await _context.Employees.ToListAsync();
+
+           var result = await _context.Employees.Select(e => new EmployeeDto
+            {
+                Id = e.Id,
+                FullName = e.FullName
+            })
+                .FirstOrDefaultAsync(e => e.Id == employeeId);
+
+            if(result == null) return new EmployeeDto();
+
+            return result;
         }
 
         public async Task AddAsync(EmployeeEntity employee)
